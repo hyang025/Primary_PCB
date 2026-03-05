@@ -540,6 +540,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Removed LEDS for IMU Chip Select, Replaced with Resets for PICO and ZED9"
+		(exclude_from_sim no)
+		(at 96.266 61.976 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "9d29028e-6416-4d8c-ad16-e5edbca59e99")
+	)
 	(wire
 		(pts
 			(xy 35.56 81.28) (xy 36.83 81.28)
@@ -706,7 +716,7 @@
 			)
 		)
 	)
-	(global_label "IMU_CS1_ACCEL"
+	(global_label "3.3v_Switched"
 		(shape input)
 		(at 36.83 67.31 180)
 		(fields_autoplaced yes)
@@ -718,7 +728,7 @@
 		)
 		(uuid "4b0c3b6f-0b4d-4603-baa0-a045806e49ab")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 19.0282 67.31 0)
+			(at 20.5401 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -728,7 +738,7 @@
 			)
 		)
 	)
-	(global_label "IMU_CS2_GYRO"
+	(global_label "PICO_RUN"
 		(shape input)
 		(at 33.02 57.15 180)
 		(fields_autoplaced yes)
@@ -740,7 +750,7 @@
 		)
 		(uuid "706be1fa-9922-4c00-aee8-18b74cf07f92")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 16.0648 57.15 0)
+			(at 20.6609 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
