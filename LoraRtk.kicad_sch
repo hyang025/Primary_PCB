@@ -2600,7 +2600,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "RESET Switch for PICO"
+	(text "RESET Switch for PICO when PULLED DOWN/ Built in pull UP/"
 		(exclude_from_sim no)
 		(at 107.442 125.222 0)
 		(effects
@@ -2659,6 +2659,16 @@
 			)
 		)
 		(uuid "b48d74eb-db53-4f21-941e-d188a642fe99")
+	)
+	(text "PICO SPARE GPIO2"
+		(exclude_from_sim no)
+		(at 218.948 82.804 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "d0fa7ebe-a0b2-47f5-be6c-79de23c1400f")
 	)
 	(junction
 		(at 106.68 53.34)
@@ -2719,10 +2729,6 @@
 	(no_connect
 		(at 127 66.04)
 		(uuid "abbd4d82-094e-438b-97ca-ba38c42d4697")
-	)
-	(no_connect
-		(at 147.32 50.8)
-		(uuid "b38efe34-5703-43c2-938d-9db5a3c6fa08")
 	)
 	(no_connect
 		(at 69.85 68.58)

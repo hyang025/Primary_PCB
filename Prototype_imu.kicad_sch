@@ -2288,7 +2288,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nf"
+		(property "Value" "10uF"
 			(at 269.24 158.7562 0)
 			(effects
 				(font
