@@ -2620,15 +2620,15 @@
 		)
 		(uuid "24d6f28f-e425-4b7e-952a-f38ae202e9ab")
 	)
-	(text "BACKUP UART AND I2C for ZEDF9P"
+	(text "PICO SPARE GPIO"
 		(exclude_from_sim no)
-		(at 223.012 54.102 0)
+		(at 218.186 54.102 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
-		(uuid "7b993e57-99d2-4746-8fa4-62c3bae430e0")
+		(uuid "3886229d-3890-49f0-a5ec-ddf75a59a6a2")
 	)
 	(text "UART2 on the zedf9p will auto configure \nRTCM3 correction data\n"
 		(exclude_from_sim no)
@@ -2697,44 +2697,32 @@
 		(uuid "d4514698-6f79-4af0-be85-ad4cdac3b8c0")
 	)
 	(no_connect
-		(at 24.13 45.72)
-		(uuid "053c4550-4d0f-4cab-ae73-59548129cecb")
+		(at 146.05 48.26)
+		(uuid "22aa5610-5f78-43c0-b891-490c00f78850")
 	)
 	(no_connect
-		(at 69.85 76.2)
-		(uuid "10d21d1d-e611-4f01-a4f5-9e439ab2d12f")
-	)
-	(no_connect
-		(at 218.44 48.26)
-		(uuid "3ea12530-2293-4ef7-9cab-9796563fc8e1")
+		(at 24.13 40.64)
+		(uuid "6a49d0f9-5c91-47ea-8442-63ea2f1d30b5")
 	)
 	(no_connect
 		(at 69.85 78.74)
 		(uuid "851be3c8-f857-4acd-b139-6fb315c4c3ef")
 	)
 	(no_connect
-		(at 69.85 63.5)
-		(uuid "88f00eac-2ffd-40cd-ad4b-65d08fe419c7")
-	)
-	(no_connect
-		(at 24.13 55.88)
-		(uuid "8acb3e30-3127-42a0-8d95-5b78f3cad0a3")
+		(at 127 63.5)
+		(uuid "8b1d7d33-9711-4fa3-8818-0071a2e1503a")
 	)
 	(no_connect
 		(at 119.38 118.11)
 		(uuid "a339ca96-efc9-4094-951d-45683ffc1612")
 	)
 	(no_connect
-		(at 24.13 48.26)
-		(uuid "a5727b64-4fa4-4400-94d4-13d05dce129a")
+		(at 127 66.04)
+		(uuid "abbd4d82-094e-438b-97ca-ba38c42d4697")
 	)
 	(no_connect
-		(at 24.13 78.74)
-		(uuid "a9f27e03-9558-403e-ab87-5c03500abfc2")
-	)
-	(no_connect
-		(at 24.13 60.96)
-		(uuid "b75722de-6b33-4e7c-afb4-062f60209d81")
+		(at 147.32 50.8)
+		(uuid "b38efe34-5703-43c2-938d-9db5a3c6fa08")
 	)
 	(no_connect
 		(at 69.85 68.58)
@@ -2743,18 +2731,6 @@
 	(no_connect
 		(at 146.05 76.2)
 		(uuid "c9c3aa09-5bc1-4b2f-97e1-c29973995750")
-	)
-	(no_connect
-		(at 24.13 58.42)
-		(uuid "e5c9afd8-257e-4150-87f7-ef912cc150f1")
-	)
-	(no_connect
-		(at 24.13 81.28)
-		(uuid "e819c9da-30e8-4d1f-905d-b566681802c9")
-	)
-	(no_connect
-		(at 24.13 63.5)
-		(uuid "e987e5f6-b2fc-4ca2-b26f-a7e8994c03ed")
 	)
 	(wire
 		(pts
@@ -3002,6 +2978,28 @@
 			)
 		)
 	)
+	(global_label "GPIO0"
+		(shape input)
+		(at 24.13 45.72 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "08fd7767-bf14-4a3b-aa76-ea78e0a1533c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 15.46 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "SX_CS"
 		(shape input)
 		(at 24.13 53.34 180)
@@ -3112,6 +3110,50 @@
 			)
 		)
 	)
+	(global_label "GPIO22"
+		(shape input)
+		(at 219.71 74.93 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "10b4258b-5b8a-4430-88c1-c6655cb32078")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 229.5895 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "GPIO22"
+		(shape input)
+		(at 69.85 63.5 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "129311d9-ec66-4cd0-95e4-8857180aa6df")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 79.7295 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "SX_RESET"
 		(shape input)
 		(at 146.05 33.02 0)
@@ -3156,9 +3198,31 @@
 			)
 		)
 	)
-	(global_label "RX2_RTK"
+	(global_label "GPIO1"
 		(shape input)
-		(at 218.44 38.1 0)
+		(at 24.13 48.26 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1c8ce1ae-c35f-4d59-9230-1bb88443b62b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 15.46 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "GPIO4"
+		(shape input)
+		(at 218.44 43.18 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3166,9 +3230,9 @@
 			)
 			(justify left)
 		)
-		(uuid "199d0f03-8dcc-4a16-bfb1-470edd4d41ba")
+		(uuid "203e80f1-b6a5-408d-a880-1de0b9943f25")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 229.5894 38.1 0)
+			(at 227.11 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3222,28 +3286,6 @@
 			)
 		)
 	)
-	(global_label "SDA_RTK"
-		(shape input)
-		(at 127 63.5 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "33474556-26f9-42c4-b8a8-5738b0090d4c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 115.9715 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "SX_MISO"
 		(shape input)
 		(at 24.13 76.2 180)
@@ -3262,6 +3304,28 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "GPIO0"
+		(shape input)
+		(at 218.44 38.1 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "34f846a5-86b0-494f-be2d-2cc3e26816e5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 227.11 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 				(hide yes)
 			)
 		)
@@ -3288,6 +3352,28 @@
 			)
 		)
 	)
+	(global_label "GPIO7"
+		(shape input)
+		(at 24.13 63.5 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "35a40a24-8b05-4e0f-999b-7c0309accbf5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 15.46 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "TX_RTK"
 		(shape input)
 		(at 146.05 55.88 0)
@@ -3301,28 +3387,6 @@
 		(uuid "35b447d0-0b4f-4bb5-a213-c5d18566aa64")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 155.6875 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "SDA_RTK"
-		(shape input)
-		(at 218.44 43.18 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "3666b7d8-99c2-4d30-910a-a27603338894")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 229.4685 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3350,28 +3414,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "SCL_RTK"
-		(shape input)
-		(at 127 66.04 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "3bd47cca-415c-45f3-88cb-b609652771f2")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 116.032 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 				(hide yes)
 			)
 		)
@@ -3411,6 +3453,50 @@
 		(uuid "58c0d3fa-7772-446b-bced-ed3ad24eb8a2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 81.6209 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "GPIO1"
+		(shape input)
+		(at 218.44 40.64 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5ac495d3-1089-4eee-92cc-7abba9ad3854")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 227.11 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "GPIO14"
+		(shape input)
+		(at 24.13 81.28 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5ccf952d-d116-41c8-9c82-5a3c0081ebcc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 14.2505 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3508,6 +3594,50 @@
 			)
 		)
 	)
+	(global_label "GPIO13"
+		(shape input)
+		(at 24.13 78.74 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6bc66b4e-d83e-4132-b91a-1de89ec268fa")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 14.2505 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "GPIO27"
+		(shape input)
+		(at 69.85 76.2 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6f426d91-e518-4c30-bab4-9ae0787c98fd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 79.7295 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "SX_DIO1"
 		(shape input)
 		(at 69.85 58.42 0)
@@ -3521,6 +3651,50 @@
 		(uuid "74f6dfde-9027-45b2-be55-730422069ca8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 80.6366 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "GPIO6"
+		(shape input)
+		(at 24.13 60.96 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "758a0956-ba75-4358-81d6-221a3bc835db")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 15.46 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "GPIO27"
+		(shape input)
+		(at 219.71 77.47 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "79f5e463-e050-4afe-838f-63a3f16d4679")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 229.5895 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3552,6 +3726,28 @@
 			)
 		)
 	)
+	(global_label "GPIO6"
+		(shape input)
+		(at 218.44 48.26 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7df11d09-a49d-4d70-a18c-01ff594c5000")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 227.11 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "SX_CLK"
 		(shape input)
 		(at 128.27 33.02 180)
@@ -3574,28 +3770,6 @@
 			)
 		)
 	)
-	(global_label "TX2_RTK"
-		(shape input)
-		(at 218.44 40.64 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "9272bf86-b081-4f27-a089-89e57eb00b0e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 229.287 40.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "IMU_INT"
 		(shape output)
 		(at 69.85 53.34 0)
@@ -3609,6 +3783,28 @@
 		(uuid "991ae5fd-c8ac-42ac-88ad-23ac902687f1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 80.0924 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "GPIO5"
+		(shape input)
+		(at 218.44 45.72 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9be073fc-a497-4271-ace5-63a682835b7c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 227.11 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3658,6 +3854,28 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "GPIO5"
+		(shape input)
+		(at 24.13 58.42 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a28d0633-4896-415e-972b-1aae48d38dc9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 15.46 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 				(hide yes)
 			)
 		)
@@ -3882,6 +4100,28 @@
 			)
 		)
 	)
+	(global_label "GPIO13"
+		(shape input)
+		(at 219.71 69.85 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c55dda2f-9bbe-440b-bca4-e78288c88b5a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 229.5895 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "CS_RTK"
 		(shape input)
 		(at 146.05 60.96 0)
@@ -3895,6 +4135,28 @@
 		(uuid "c75d88fb-ccc1-489e-a6ae-cd5671986301")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 155.9899 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "GPIO7"
+		(shape input)
+		(at 219.71 67.31 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cfe297f3-970e-47a2-b9cc-68d07d31ce7e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.38 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4080,6 +4342,28 @@
 			)
 		)
 	)
+	(global_label "GPIO4"
+		(shape input)
+		(at 24.13 55.88 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ef44f882-04d6-4599-a926-3782512a57c7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 15.46 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "SX_BAT"
 		(shape input)
 		(at 69.85 73.66 0)
@@ -4102,9 +4386,9 @@
 			)
 		)
 	)
-	(global_label "SCL_RTK"
+	(global_label "GPIO14"
 		(shape input)
-		(at 218.44 45.72 0)
+		(at 219.71 72.39 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4112,9 +4396,9 @@
 			)
 			(justify left)
 		)
-		(uuid "fc1e75cd-3667-49dd-a910-78656175d97f")
+		(uuid "fab03db8-7705-4f27-862f-733bffb7b752")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 229.408 45.72 0)
+			(at 229.5895 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4542,6 +4826,83 @@
 			(project "Prototype_imu"
 				(path "/6c61cb03-0d92-420f-b6df-48ebd41de8b7/8a6baaf7-3d21-4223-a1dd-ba4b028d9344"
 					(reference "C9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 214.63 72.39 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "51f83acd-3742-4fdf-9731-51f318d0ccb5")
+		(property "Reference" "J4"
+			(at 214.63 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 214.63 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical"
+			(at 214.63 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 214.63 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 214.63 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "5"
+			(uuid "8fcdf557-83aa-4800-a757-5df35bac33c8")
+		)
+		(pin "1"
+			(uuid "1c941d99-e20b-41c1-8888-bdfffcc41fe8")
+		)
+		(pin "4"
+			(uuid "970def0a-a670-4841-b336-ff73c7468eb0")
+		)
+		(pin "3"
+			(uuid "3fab12e6-e9f6-4da0-a141-9b720d9db874")
+		)
+		(pin "2"
+			(uuid "f9bcd301-e6b8-43d3-8990-5dd58a0327de")
+		)
+		(instances
+			(project "Prototype_imu"
+				(path "/6c61cb03-0d92-420f-b6df-48ebd41de8b7/8a6baaf7-3d21-4223-a1dd-ba4b028d9344"
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -5487,19 +5848,21 @@
 		(fields_autoplaced yes)
 		(uuid "b0fa863b-8e6d-4bd2-9f29-c54e389ef262")
 		(property "Reference" "C4"
-			(at 157.48 73.6537 90)
+			(at 166.37 72.3835 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Value" ".1uf"
-			(at 160.02 73.6537 90)
+		(property "Value" "10uf"
+			(at 166.37 74.9235 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
