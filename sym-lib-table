@@ -1,4 +1,0 @@
-(sym_lib_table
-  (version 7)
-  (lib (name "primary_pcb")(type "KiCad")(uri "${KIPRJMOD}/primary_pcb.kicad_sym")(options "")(descr ""))
-)
